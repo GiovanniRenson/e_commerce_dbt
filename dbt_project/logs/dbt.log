@@ -1,0 +1,30 @@
+[0m13:50:54.931822 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75aec0a3ff50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75aec0a3f710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75aec0a3ec50>]}
+
+
+============================== 13:50:54.940336 | a72296b2-2c4c-4f4e-a0ef-b6df512658c8 ==============================
+[0m13:50:54.940336 [info ] [MainThread]: Running with dbt=1.11.6
+[0m13:50:54.942013 [debug] [MainThread]: running dbt with arguments {'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'printer_width': '80', 'invocation_command': 'dbt init', 'log_cache_events': 'False', 'introspect': 'True', 'target_path': 'None', 'version_check': 'True', 'write_json': 'True', 'debug': 'False', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'profiles_dir': '/root/.dbt', 'quiet': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'log_path': 'logs', 'warn_error': 'None', 'log_format': 'default', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'no_print': 'None'}
+[0m13:51:54.658995 [debug] [MainThread]: Starter project path: /usr/local/lib/python3.11/site-packages/dbt/include/starter_project
+[0m13:51:54.911935 [info ] [MainThread]: 
+Your new dbt project "dbt_ecommerce" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m13:51:54.913758 [info ] [MainThread]: Setting up your profile.
+[0m13:54:15.528112 [info ] [MainThread]: Profile dbt_ecommerce written to /root/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m13:54:15.546577 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 195.38095, "process_in_blocks": "99016", "process_kernel_time": 0.812274, "process_mem_max_rss": "111332", "process_out_blocks": "3184", "process_user_time": 1.709413}
+[0m13:54:15.549259 [debug] [MainThread]: Command `dbt init` succeeded at 13:54:15.548897 after 195.38 seconds
+[0m13:54:15.552465 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75aec0a91850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75aec0a27cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75aec0a276d0>]}
+[0m13:54:15.554223 [debug] [MainThread]: Flushing usage events
+[0m13:54:17.269835 [debug] [MainThread]: An error was encountered while trying to flush usage events

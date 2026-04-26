@@ -1,0 +1,12 @@
+dbt_ecommerce:
+  outputs:
+    dev:
+      dbname: ecommerce
+      host: postgres
+      pass: pass@123
+      port: 5432
+      schema: dev_schema
+      threads: 4
+      type: postgres
+      user: renson
+  target: dev
